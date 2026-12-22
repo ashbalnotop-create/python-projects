@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pdf2docx
+pillow
+pymupdf
+weasyprint
+python-multipart
